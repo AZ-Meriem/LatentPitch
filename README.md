@@ -1,8 +1,9 @@
 
 # LatentPitch: High-Dimensional Latent Profiling & Scouting Architecture
-Feel free to try out **[Live Interactive Web App](https://latentpitch.streamlit.app/)**
+
 A football player similarity and profiling tool built on high-dimensional latent space analysis. It standardises per-90 event metrics across the top five European leagues, reduces them via PCA, and measures similarity between players using cosine distance in the resulting latent space.
 
+Feel free to try out **[Live Interactive Web App](https://latentpitch.streamlit.app/)**.
 ## Overview
 
 LatentPitch takes raw player telemetry, normalises it for playing time, runs positional cohort-conditioned PCA, and returns a ranked list of the most similar players to any chosen target. The default configuration uses 10 principal components, capturing ~83.7% of active metric variance, and operates on a 171-feature dataset for the 2025/26 season.
